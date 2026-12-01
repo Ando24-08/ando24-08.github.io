@@ -210,6 +210,12 @@ footer .in{border-top:1px solid var(--line);padding-block:44px 64px;letter-spaci
 }
 /* v21 purchase prices */
 .notes .cost{display:block;margin-top:10px;font-style:normal;font-size:.78rem;letter-spacing:.08em;color:var(--leaf);font-variant-numeric:lining-nums tabular-nums}
+/* v22 contact */
+#contact .in{padding-block:24px 96px;gap:24px}
+.contact{display:flex;justify-content:center;flex-wrap:wrap;gap:14px}
+.contact a{display:inline-flex;align-items:center;min-height:44px;padding:0 24px;border-radius:999px;border:1px solid var(--panel-line);background:var(--panel);box-shadow:var(--shadow);color:var(--forest);font-size:1.02rem;letter-spacing:.01em;transition:transform .4s cubic-bezier(.2,.7,.2,1),border-color .4s ease}
+.contact a:hover{text-decoration:none;transform:translateY(-2px);border-color:var(--leaf)}
+@media (max-width:480px){nav ul{gap:12px}nav a{font-size:.82rem}}
 @supports not (background:color-mix(in srgb,red,blue)){header.site{background:var(--bg)}.two > div{background:transparent}}
 </style>
 </head>
@@ -217,7 +223,7 @@ footer .in{border-top:1px solid var(--line);padding-block:44px 64px;letter-spaci
 
 <header class="site"><div class="in">
   <a class="name" href="#top">安藤</a>
-  <nav aria-label="Sections"><ul><li><a href="#thesis">Thesis</a></li><li><a href="#portfolio">Portfolio</a></li><li><a href="#approach">Approach</a></li></ul></nav>
+  <nav aria-label="Sections"><ul><li><a href="#thesis">Thesis</a></li><li><a href="#portfolio">Portfolio</a></li><li><a href="#approach">Approach</a></li><li><a href="#contact">Contact</a></li></ul></nav>
 </div></header>
 
 <main id="top">
@@ -290,6 +296,13 @@ footer .in{border-top:1px solid var(--line);padding-block:44px 64px;letter-spaci
       <div class="block"><h3>What I look for</h3><p class="look">A great business. Great people. The right price.</p></div>
     </div>
     <p class="muted center">Learning from the greats.</p>
+  </div></section>
+  <section class="s" id="contact"><div class="in">
+    <div class="head"><div class="kicker">Contact</div></div>
+    <div class="contact">
+      <a href="https://www.linkedin.com/in/anthony-an-1222652b4" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:jaerrayjh9@gmail.com">jaerrayjh9@gmail.com</a>
+    </div>
   </div></section>
 </main>
 
